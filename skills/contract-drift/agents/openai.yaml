@@ -1,0 +1,3 @@
+interface:
+  display_name: "Contract Drift"
+  short_description: "Find where callers and the APIs or schemas they use disagree"

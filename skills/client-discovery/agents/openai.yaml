@@ -1,0 +1,3 @@
+interface:
+  display_name: "Client Discovery"
+  short_description: "Map an unfamiliar client environment with cited evidence"

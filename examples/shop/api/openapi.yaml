@@ -1,0 +1,62 @@
+openapi: 3.0.3
+info:
+  title: Orders API
+  version: 1.4.0
+paths:
+  /products:
+    get:
+      summary: List products
+      responses:
+        '200':
+          description: Products
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Product'
+  /orders:
+    post:
+      summary: Create an order
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/NewOrder'
+      responses:
+        '201':
+          description: Created
+  /orders/{id}:
+    get:
+      summary: Read an order
+      responses:
+        '200':
+          description: The order
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Order'
+    delete:
+      summary: Cancel an order
+      responses:
+        '204':
+          description: Cancelled
+components:
+  schemas:
+    Product:
+      type: object
+      properties:
+        id: { type: string }
+        name: { type: string }
+    NewOrder:
+      type: object
+      required: [items, currency]
+      properties:
+        items: { type: array, items: { type: object } }
+        currency: { type: string }
+    Order:
+      type: object
+      properties:
+        id: { type: string }
+        total: { type: number }
+        status: { type: string }
