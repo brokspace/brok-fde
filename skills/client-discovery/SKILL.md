@@ -12,7 +12,8 @@ change nothing in any member.
 ## Evidence rules
 
 - Every claim ends with `member:path:line` (`path:line` for this repository),
-  taken from a file you read. A search snippet is a lead, not proof: open it.
+  taken from a file you read. Members and relationships come from
+  `brok workspace export`: cite that command instead. A search snippet is a lead, not proof: open it.
 - What you cannot show goes under **Unknowns**, with who could answer it.
 - Never copy a secret, a token or personal data into the document. Name the
   place instead.
@@ -57,3 +58,6 @@ Write `DISCOVERY.md` in this workspace, not in a member:
 ```
 
 Finish by saying how many claims you cited and how many unknowns remain.
+
+**Outside systems** are services the members call that are not members themselves (hosts, URLs, the
+variable names of their keys). A call from one member to another is not one.

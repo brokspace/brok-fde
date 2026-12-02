@@ -11,6 +11,8 @@ For reviewing the skills' output. Not part of the example workspace.
 | breaks | `web` creates orders without the required `currency` | `web:src/orders.ts:13`, `api:openapi.yaml:53` |
 | breaks | `api` selects `email`; the column is `customer_email` | `api:src/server.ts:19`, `db:schema.sql:12` |
 | note | `GET /orders/{id}` returns a field the specification does not list | `api:src/server.ts:19`, `api:openapi.yaml:57` |
+| breaks | `web` sends no `Authorization` header; the API requires one and the specification declares no security scheme | `web:src/orders.ts:10`, `api:src/server.ts:12` |
+| note | `/admin/orders` exists in the code and not in the specification | `api:src/server.ts:28` |
 
 Matching, and not to be reported: `GET /products` and the fields `id` and `name`.
 
