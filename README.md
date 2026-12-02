@@ -15,7 +15,7 @@ This is a **skill shard**: Markdown only. No process runs, it asks for no permis
 
 ## Install
 
-Needs brok 0.17 or newer. In your workspace:
+Needs brok 0.17 or newer (0.19 is what the example was last checked on). In your workspace:
 
 ```sh
 brok shard install https://github.com/brokspace/brok-fde
@@ -33,6 +33,8 @@ brok init --isolated
 brok workspace add ../web --yes
 brok workspace add ../api --yes
 brok workspace relate web consumes_api api
+# with a database repository, as in the example:
+# brok workspace add ../db --yes && brok workspace relate api depends_on db
 ```
 
 Then run `/fde` in your coding agent.
