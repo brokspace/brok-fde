@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+### Changed
+
+- The pull request template asks for `Closes #<issue-number>` and for an approved issue (`ready-for-agent`, `ready-for-human`, `help wanted` or `good first issue`) within [SCOPE.md](https://github.com/brokspace/brok/blob/main/SCOPE.md); see [Pull requests start with an issue](https://github.com/brokspace/.github/blob/main/CONTRIBUTING.md#pull-requests-start-with-an-issue).
+
 ### Fixed
 
 - Findings of an independent trial of the skills: `contract-drift` also takes `depends_on` pairs, compares authentication and lists routes missing from the specification; `infosec-readiness` cites the listed directory for missing things and may read `.env.example`; `client-discovery` cites `brok workspace export` for members; "outside systems" and "data that leaves the system" are defined; the README sets up the database member ([brok#262](https://github.com/brokspace/brok/issues/262)).
