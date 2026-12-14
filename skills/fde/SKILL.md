@@ -1,6 +1,7 @@
 ---
 name: fde
 description: Start here in a client environment, to pick the right skill and check the workspace is ready.
+license: MIT
 disable-model-invocation: true
 ---
 

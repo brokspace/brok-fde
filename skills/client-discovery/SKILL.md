@@ -1,6 +1,7 @@
 ---
 name: client-discovery
 description: Map an unfamiliar client environment, with every claim cited and every unknown listed.
+license: MIT
 disable-model-invocation: true
 ---
 

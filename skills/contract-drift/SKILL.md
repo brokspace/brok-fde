@@ -1,6 +1,7 @@
 ---
 name: contract-drift
 description: Find where callers no longer match the API, schema or event they use, with both sides cited.
+license: MIT
 disable-model-invocation: true
 ---
 
