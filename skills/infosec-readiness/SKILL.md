@@ -1,6 +1,7 @@
 ---
 name: infosec-readiness
 description: Draft the questions and findings for a client's security review, for a person to check. Not an audit.
+license: MIT
 disable-model-invocation: true
 ---
 
