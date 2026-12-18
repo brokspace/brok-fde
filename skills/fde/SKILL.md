@@ -1,6 +1,6 @@
 ---
 name: fde
-description: Start here in a client environment, to pick the right skill and check the workspace is ready.
+description: Start here in a client environment, to check the workspace is ready, pick the right skill and plan the work with the agent using the 4D Framework.
 license: MIT
 disable-model-invocation: true
 ---
@@ -33,4 +33,21 @@ Run these and report only what is wrong, with the fix:
 | Hand the work over | `brok workspace export`, then the `handoff` skill |
 | Check a change before shipping | `brok verify`, then the `code-review` skill |
 
-Answer with the one skill, one line of why, and anything to fix first.
+## Plan the work (4D)
+
+Shape the answer with the 4D Framework (Delegation, Description, Discernment,
+Diligence) by Rick Dakan and Joseph Feller with Anthropic. Here it is our own
+short reading of it, not their text:
+
+- Delegation: say what the skill does and what stays with the engineer
+  (decisions, client conversations, anything the client has not allowed the
+  model to read).
+- Description: say what to give the skill: the goal, which members matter,
+  and what done looks like.
+- Discernment: say how to check the result: open the cited files and lines,
+  and treat uncited claims as unknown.
+- Diligence: say what to do before sharing: read it, remove secrets and
+  personal data, and own what is sent to the client.
+
+Answer with the one skill, one line of why, anything to fix first, and one
+line for each of the four.

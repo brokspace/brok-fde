@@ -47,6 +47,15 @@ Then run `/fde` in your coding agent.
   data. These are instructions to a model, not a control: read the output before you share it.
 - They find what searching and reading find. Missing something is likely.
 
+## How `/fde` plans the work
+
+`/fde` frames each task with the **4D Framework** (Delegation, Description, Discernment and Diligence) of
+Rick Dakan and Joseph Feller, created with Anthropic ([AI Fluency course](https://www.anthropic.com/learn)):
+what you hand to the agent and what you keep, what you tell it, how you check what it gives back, and what
+you own before it reaches the client. The wording in these skills is our own summary; no course text is
+copied, and this project is not endorsed by the authors or Anthropic. The framework's materials have their
+own license (Creative Commons BY-NC-SA 4.0), which does not change the license of this repository.
+
 ## Try it
 
 ```sh
