@@ -6,6 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+### Added
+
+- `/fde` plans the work with the 4D Framework (Delegation, Description, Discernment, Diligence) by Rick Dakan and Joseph Feller with Anthropic, in our own words and with credit in the README ([#9](https://github.com/brokspace/brok-fde/issues/9)).
+
+### Changed
+
+- CI pins brokspace/brok-shard-check to its first release, v0.2.0 (`bd8575d`), instead of a staging commit (brokspace/brok-shard-check#16).
+
 ## [0.1.2] - 2026-12-17
 
 ### Added
