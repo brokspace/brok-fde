@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-18
+
 ### Added
 
 - `/fde` plans the work with the 4D Framework (Delegation, Description, Discernment, Diligence) by Rick Dakan and Joseph Feller with Anthropic, in our own words and with credit in the README ([#9](https://github.com/brokspace/brok-fde/issues/9)).
